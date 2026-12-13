@@ -6,7 +6,7 @@
 
 | Repository | Description |
 |---|---|
-| **[knowledge-bank](https://github.com/Disha-Learning/knowledge-bank)** | Textbook PDF ingestion, chapter-grounded question generation, a searchable question bank, and test PDF export powered by FastAPI, PostgreSQL, and Gemini. |
+| **[knowledge-bank](https://github.com/dishalearning/knowledge-bank)** | Textbook PDF ingestion, chapter-grounded question generation, a searchable question bank, and test PDF export powered by FastAPI, PostgreSQL, and Gemini. |
 
 *More projects coming soon.*
 
